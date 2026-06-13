@@ -1,0 +1,75 @@
+[2025-08-10 10:31:23] Received order: table_number=9, waiter_name=KEN, destination=bar
+[2025-08-10 10:31:23] Raw order_items: [{"name":"CHICKEN FULL","quantity":1,"price":200}]
+[2025-08-10 10:31:23] Decoded items: Array
+(
+    [0] => Array
+        (
+            [name] => CHICKEN FULL
+            [quantity] => 1
+            [price] => 200
+        )
+
+)
+
+[2025-08-10 10:31:23] Updated stock for product 'CHICKEN FULL' from 499 to 498
+[2025-08-10 10:31:23] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 10:59:58] Request received
+[2025-08-10 10:59:58] Starting stock deduction
+[2025-08-10 10:59:58] Checking product 'MBUZI 1/4' quantity for deduction of 1
+[2025-08-10 10:59:58] Updating product 'MBUZI 1/4' stock from 498 to 497
+[2025-08-10 10:59:58] Inserting order receipt
+[2025-08-10 10:59:58] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 11:19:17] Request received
+[2025-08-10 11:19:17] Starting stock deduction
+[2025-08-10 11:19:17] Checking product 'MBUZI 1/4' quantity for deduction of 1
+[2025-08-10 11:19:17] Updating product 'MBUZI 1/4' stock from 498 to 497
+[2025-08-10 11:19:17] Inserting order receipt
+[2025-08-10 11:19:17] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 11:19:57] Request received
+[2025-08-10 11:19:57] Starting stock deduction
+[2025-08-10 11:19:57] Checking product 'MBUZI 1/4' quantity for deduction of 1
+[2025-08-10 11:19:57] Updating product 'MBUZI 1/4' stock from 498 to 497
+[2025-08-10 11:19:57] Inserting order receipt
+[2025-08-10 11:19:57] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 11:20:17] Request received
+[2025-08-10 11:20:17] Starting stock deduction
+[2025-08-10 11:20:17] Checking product 'MBUZI 1/4' quantity for deduction of 1
+[2025-08-10 11:20:17] Updating product 'MBUZI 1/4' stock from 498 to 497
+[2025-08-10 11:20:17] Inserting order receipt
+[2025-08-10 11:20:17] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 11:22:51] Request received
+[2025-08-10 11:22:51] Starting stock deduction
+[2025-08-10 11:22:51] Checking product 'MBUZI 1/4' quantity for deduction of 2
+[2025-08-10 11:22:51] Updating product 'MBUZI 1/4' stock from 498 to 496
+[2025-08-10 11:22:51] Inserting order receipt
+[2025-08-10 11:22:51] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 11:42:26] Request received
+[2025-08-10 11:42:26] Starting stock deduction
+[2025-08-10 11:42:26] Request received
+[2025-08-10 11:42:26] Starting stock deduction
+[2025-08-10 11:42:26] Checking product 'BALOZI' quantity for deduction of 1
+[2025-08-10 11:42:26] Updating product 'BALOZI' stock from 38 to 37
+[2025-08-10 11:42:26] Checking product 'BALOZI' quantity for deduction of 1
+[2025-08-10 11:42:26] Updating product 'BALOZI' stock from 38 to 37
+[2025-08-10 11:42:26] Inserting order receipt
+[2025-08-10 11:42:26] Inserting order receipt
+[2025-08-10 11:42:26] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 11:42:26] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 11:52:23] Request received
+[2025-08-10 11:52:23] Starting stock deduction
+[2025-08-10 11:52:23] Checking product 'TOAST BREAD' quantity for deduction of 1
+[2025-08-10 11:52:23] Updating product 'TOAST BREAD' stock from 495 to 494
+[2025-08-10 11:52:23] Inserting order receipt
+[2025-08-10 11:52:23] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 12:53:53] Request received
+[2025-08-10 12:53:53] Starting stock deduction
+[2025-08-10 12:53:53] Checking product 'TOAST BREAD' quantity for deduction of 1
+[2025-08-10 12:53:53] Updating product 'TOAST BREAD' stock from 495 to 494
+[2025-08-10 12:53:53] Inserting order receipt
+[2025-08-10 12:53:53] Exception: Unknown column 'destination' in 'field list'
+[2025-08-10 13:04:33] Request received
+[2025-08-10 13:04:33] Starting stock deduction
+[2025-08-10 13:04:33] Checking product 'TUSTKER LAGER' quantity for deduction of 1
+[2025-08-10 13:04:33] Updating product 'TUSTKER LAGER' stock from 30 to 29
+[2025-08-10 13:04:33] Inserting order receipt
+[2025-08-10 13:04:33] Exception: Unknown column 'destination' in 'field list'

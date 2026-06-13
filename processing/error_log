@@ -1,0 +1,7 @@
+[14-Jul-2022 18:31:53 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/ROSE_SU/processing/stock_value.php on line 20
+[14-Jul-2022 18:32:08 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/ROSE_SU/processing/stock_value.php on line 20
+[14-Jul-2022 18:32:16 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/ROSE_SU/processing/stock_value.php on line 20
+[14-Jul-2022 18:32:37 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/ROSE_SU/processing/stock_value.php on line 20
+[14-Jul-2022 18:33:33 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/ROSE_SU/processing/stock_value.php on line 20
+[14-Jul-2022 18:35:01 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/ROSE_SU/processing/stock_value.php on line 20
+[14-Jul-2022 18:49:36 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/ROSE_SU/processing/stock_value.php on line 20

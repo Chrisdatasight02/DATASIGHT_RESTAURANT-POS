@@ -1,0 +1,15 @@
+export stock     --okk
+compress report..okkk
+pseudo report...okkkkkk
+activate movement by Date report....okkkk
+auto compute qty minus xx-----------okkkk
+report on buying times qty...okkkkk
+show sp bp---okkk
+
+
+
+
+
+add receive 2 mvmmt
+sales 2 excell
+

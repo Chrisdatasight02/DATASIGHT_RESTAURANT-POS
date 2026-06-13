@@ -1,0 +1,4 @@
+[10-Mar-2022 10:05:15 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/MASIVIJO/processing_pos/load_sales_report_total.php on line 26
+[10-Mar-2022 10:07:19 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/MASIVIJO/processing_pos/load_sales_report_total.php on line 26
+[10-Mar-2022 10:08:18 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/MASIVIJO/processing_pos/load_sales_report_total.php on line 26
+[10-Mar-2022 10:08:55 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/kevsofts/public_html/MASIVIJO/processing_pos/load_sales_report_total.php on line 26

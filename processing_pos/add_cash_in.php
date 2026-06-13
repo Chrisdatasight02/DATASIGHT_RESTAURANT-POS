@@ -1,0 +1,27 @@
+<?php
+
+session_start();
+include("../db_conn/db.php");
+
+$MY_CKECKS=$_SESSION['userRole'];
+$USER_NAME=$_SESSION['userName'];
+
+
+    $ExpenseName=$_POST['expenseName'];
+	$Amount=$_POST['amount'];
+	date_default_timezone_set('Africa/Nairobi');
+        $custom_date=date("Y-m-d"); //DATE
+        $custom_time=date("h:i A"); //TIME
+	
+
+$query="INSERT INTO cash_in (name,amount,my_date,posted_by) VALUES('$ExpenseName','$Amount','$custom_date','$USER_NAME') ";
+
+if(mysqli_query($conn, $query)){
+    echo "Inserted Successfully";
+}else{
+    echo mysqli_error($conn);
+}
+
+mysqli_close($conn);
+
+?>
